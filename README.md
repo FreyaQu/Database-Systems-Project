@@ -3,8 +3,6 @@
 **Team:** Fangyu Qu (fq2069), Chloe He (ch4087)  
 **Term:** Fall 2025
 
----
-
 ## 1) Project Overview
 
 This project builds an Enterprise Data Architecture (EDA) for an insurance domain, extends the schema to support health/lifestyle risk analytics, and delivers an end-to-end workflow application that integrates an Azure SQL OLTP/ODS database with machine learning for operational underwriting decision support.
