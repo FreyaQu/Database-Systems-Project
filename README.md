@@ -71,7 +71,7 @@ The application:
 ### 4.2 SQL Server ODBC Driver
 - Install **ODBC Driver 18 for SQL Server** (required by pyodbc + SQLAlchemy connection).
 
-### 4.3 Python dependencies
+### 4.3 Python Dependencies
 Create (or update) `requirements.txt` to include at least:
 - streamlit
 - sqlalchemy
@@ -83,7 +83,7 @@ Create (or update) `requirements.txt` to include at least:
 
 ## 5) Database Setup (Azure SQL)
 
-### 5.1 Create schema
+### 5.1 Create Schema
 Run the DDL in Part II SQL file on Azure SQL database:
 
 - `part2/qu_he_p2_fa25_schema.sql`
@@ -91,7 +91,7 @@ Run the DDL in Part II SQL file on Azure SQL database:
 You can execute it via:
 - Azure Portal Query editor
 
-### 5.2 Load data
+### 5.2 Load Data
 If you are using the Part III synthetic dataset:
 - Run the DDL in Part III SQL file on Azure SQL database:
 
@@ -100,7 +100,7 @@ If you are using the Part III synthetic dataset:
 You can execute it via:
 - Azure Portal Query editor
 
-### 5.3 Minimum required tables
+### 5.3 Minimum Required Tables
 The portal + ML engine assumes these tables exist:
 - `Customer`
 - `PatientHealthSurvey`
@@ -115,7 +115,7 @@ streamlit run app.py
 
 Then open the URL shown in your terminal (usually `http://localhost:8501`).
 
-### Using the portal
+### Using the Portal
 1. Enter a valid `CustomerID`
 2. Confirm the portal displays the selected customer’s age and gender
 3. Fill the lifestyle survey fields
