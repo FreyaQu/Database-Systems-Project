@@ -37,11 +37,11 @@ The application:
 
 ## 3) Design Highlights
 
-### Part I — EDA / ER Model
+### Part I - EDA / ER Model
 - ER model decomposed into logical domains (e.g., Customer, Account, Associate, Product/Contract, Payments/Claims).
 - Business-case verification demonstrates that the model supports the required relationship patterns and constraints.
 
-### Part II — Schema Optimization + Unstructured Collection
+### Part II - Schema Optimization + Unstructured Collection
 - Introduced surrogate keys for high-fanout tables and bridge tables for many-to-many relationships.
 - Added health/lifestyle extension tables:
   - `PatientHealthSurvey`
@@ -49,13 +49,13 @@ The application:
   - `Disease_Claim` (bridge)
 - Deployed to Azure SQL Database.
 
-### Part III — Machine Learning Model
+### Part III - Machine Learning Model
 - Built a chronic disease risk predictor using:
   - Features: Age, Gender, SmokingStatus, AlcoholConsumption, DietQuality, ExerciseFrequency, StressLevel, SleepHours
   - Label: `HasDisease` derived from presence in `ChronicDiseaseRecord`
 - Trained a `RandomForestClassifier` with class imbalance handling (`class_weight='balanced'`).
 
-### Part IV — End-to-End Integration (Workflow Portal)
+### Part IV - End-to-End Integration (Workflow Portal)
 - Implemented a Streamlit underwriting portal:
   - OLTP write: inserts a new `PatientHealthSurvey` row
   - Analytics: calls the ML engine to score the customer in real time
