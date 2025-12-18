@@ -19,7 +19,7 @@ The application:
 .
 ├── part1/
 │   ├── qu_he_p1_fa25_report.docx
-│   └── qu_he_p1_fa25_er_model.pdf # ER diagrams / EDA artifacts
+│   └── qu_he_p1_fa25_er_model.pdf # ER diagrams
 ├── part2/
 │   ├── qu_he_p2_fa25_report.docx
 │   └── qu_he_p2_fa25_schema.sql   # full logical schema DDL
