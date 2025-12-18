@@ -7,15 +7,13 @@
 
 ## 1) Project Overview
 
-This project builds an Enterprise Data Architecture (EDA) for an insurance domain, extends the schema to support health/lifestyle risk analytics, and delivers an *nd-to-end workflow application that integrates an Azure SQL OLTP/ODS database with machine learning for operational underwriting decision support.
+This project builds an Enterprise Data Architecture (EDA) for an insurance domain, extends the schema to support health/lifestyle risk analytics, and delivers an end-to-end workflow application that integrates an Azure SQL OLTP/ODS database with machine learning for operational underwriting decision support.
 
 The application:
 - Collects lifestyle survey inputs for a selected customer
 - Writes a new survey row into the OLTP database
 - Runs a trained ML model to predict chronic disease risk probability (HasDisease)
 - Displays a risk tier + recommendation + model explainability (feature importance)
-
----
 
 ## 2) Repository Structure
 
@@ -38,8 +36,6 @@ The application:
 │   └── ml_engine.py               # training + inference module
 └── README.md
 ```
-
----
 
 ## 3) Design Highlights
 
@@ -69,8 +65,6 @@ The application:
 - Retraining support:
   - Model retrains at portal initialization
 
----
-
 ## 4) Requirements
 
 ### 4.1 Python
@@ -88,8 +82,6 @@ Create (or update) `requirements.txt` to include at least:
 - numpy
 - scikit-learn
 - matplotlib
-
----
 
 ## 5) Database Setup (Azure SQL)
 
@@ -116,8 +108,6 @@ The portal + ML engine assumes these tables exist:
 - `PatientHealthSurvey`
 - `ChronicDiseaseRecord`
 
----
-
 ## 6) Run the Part IV Portal (Streamlit)
 
 From the folder that contains `app.py`:
@@ -136,8 +126,6 @@ Then open the URL shown in your terminal (usually `http://localhost:8501`).
    - Success message (survey inserted)
    - Risk tier + probability + recommendation
    - Feature importance chart
-
----
 
 ## 7) Authors
 - Fangyu Qu (fq2069)
